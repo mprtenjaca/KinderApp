@@ -18,6 +18,8 @@ const EditProfile = ({setOnEdit}) => {
     const {auth} = useSelector(state => state);
     const dispatch = useDispatch()
 
+    console.log(auth)
+
     useEffect(() => {
         setUserData(auth.user)
     }, [auth.user])
